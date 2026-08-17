@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>¿Dónde comprar fichas LavaYa?</title>
+  <title>¿Dónde venden fichas de LavaYa?</title>
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
@@ -37,6 +37,14 @@
       <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
       <button id="zoom-out" type="button" aria-label="Zoom out">&minus;</button>
     </div>
+  </div>
+
+  <div id="info-wrap">
+    <div id="info-panel" class="hidden">
+      <p id="info-blurb"></p>
+      <a id="info-link" href="https://github.com/brainbicycle/findfichas" target="_blank" rel="noopener"></a>
+    </div>
+    <button id="info-btn" title="About" aria-label="About">i</button>
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

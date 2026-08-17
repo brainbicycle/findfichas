@@ -225,6 +225,70 @@ html, body {
   color: var(--orange-bright);
 }
 
+/* Info button - bottom-left, panel opens upward above it */
+#info-wrap {
+  position: absolute;
+  bottom: 22px;
+  left: 12px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+#info-btn {
+  width: 44px;
+  height: 44px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  box-shadow: 0 0 10px rgba(255, 107, 53, 0.35), 0 2px 8px rgba(0, 0, 0, 0.6);
+  color: var(--orange);
+  font-family: "Press Start 2P", monospace;
+  font-size: 14px;
+  cursor: pointer;
+  order: 2;
+}
+
+#info-btn:hover {
+  background: rgba(255, 107, 53, 0.15);
+  color: var(--orange-bright);
+}
+
+#info-panel {
+  order: 1;
+  width: 240px;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  background: var(--panel);
+  box-shadow: 0 0 10px rgba(255, 107, 53, 0.35), 0 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+#info-panel.hidden {
+  display: none;
+}
+
+#info-blurb {
+  margin: 0 0 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+#info-link {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--orange-bright);
+}
+
+#info-link:hover {
+  color: var(--orange);
+}
+
 /* Kiosco markers - neon orange pin */
 .kiosco-pin-dot {
   width: 14px;

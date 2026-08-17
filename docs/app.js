@@ -146,15 +146,28 @@ locateBtn.addEventListener("click", () => {
 // --- Language switch (ES / EN segmented control) ---
 const langSwitchBtns = document.querySelectorAll(".lang-switch-btn");
 
+const infoBtn = document.getElementById("info-btn");
+const infoPanel = document.getElementById("info-panel");
+const infoBlurb = document.getElementById("info-blurb");
+const infoLink = document.getElementById("info-link");
+
 function applyStaticStrings() {
   document.title = t("pageTitle");
   searchInput.placeholder = t("searchPlaceholder");
   locateBtn.title = t("locateTitle");
   locateBtn.setAttribute("aria-label", t("locateTitle"));
+  infoBtn.title = t("infoTitle");
+  infoBtn.setAttribute("aria-label", t("infoTitle"));
+  infoBlurb.textContent = t("infoBlurb");
+  infoLink.textContent = t("infoLink");
   for (const btn of langSwitchBtns) {
     btn.classList.toggle("active", btn.dataset.lang === currentLang);
   }
 }
+
+infoBtn.addEventListener("click", () => {
+  infoPanel.classList.toggle("hidden");
+});
 
 function setLanguage(lang) {
   currentLang = lang;
