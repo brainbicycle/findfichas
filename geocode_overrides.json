@@ -1,0 +1,128 @@
+[
+  {
+    "address": "Av. Libertador y Pampa (Pto de Diarios)",
+    "barrio": "BELGRANO",
+    "lat": -34.5594217033706,
+    "lng": -58.4453125610729,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "J M Moreno 208",
+    "barrio": "CABALLITO",
+    "lat": -34.6203376069579,
+    "lng": -58.435268189906,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "W. de Tata 4957",
+    "barrio": "CASEROS",
+    "lat": -34.6008286425743,
+    "lng": -58.5663106745648,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Av. Rivadavia 1655",
+    "barrio": "CONGRESO",
+    "lat": -34.6088114356427,
+    "lng": -58.3899562610709,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Pasteur 177 (Pto de Diarios)",
+    "barrio": "CONGRESO",
+    "lat": -34.6074145934989,
+    "lng": -58.3992247764131,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Antartida Argentina y San Lorenzo (puesto de diarios)",
+    "barrio": "MARTIN CORONADO",
+    "lat": -34.5796122998172,
+    "lng": -58.5926802398223,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Carlos Calvo 1601",
+    "barrio": "MONSERRAT",
+    "lat": -34.6197884893298,
+    "lng": -58.3889636303863,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Irish Town",
+    "barrio": "NORDELTA",
+    "lat": -34.3948327591045,
+    "lng": -58.6499434745728,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Deli Moon",
+    "barrio": "NORDELTA",
+    "lat": -34.3952950380718,
+    "lng": -58.6537315923306,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Deli Moon Santa Barbara",
+    "barrio": "NORDELTA",
+    "lat": -34.4467384220027,
+    "lng": -58.6324713168998,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Belaustegui 1405",
+    "barrio": "PATERNAL",
+    "lat": -34.6067698275756,
+    "lng": -58.4598639185441,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Oliden y Mitre",
+    "barrio": "PILAR",
+    "lat": -34.4396672590268,
+    "lng": -58.799313278869,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Juan B. Justo 373",
+    "barrio": "PILAR",
+    "lat": -34.4524638179063,
+    "lng": -58.9026369745707,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Olga Cosettini 1150",
+    "barrio": "PUERTO MADERO",
+    "lat": -34.6102507086719,
+    "lng": -58.3633492168933,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Delia 914",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.54590958858474,
+    "lng": -58.703205795423585,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Lope de Vega 2818",
+    "barrio": "VILLA DEL PARQUE",
+    "lat": -34.6161119702011,
+    "lng": -58.5222113015511,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "A. M. Cervantes 5137",
+    "barrio": "VILLA LURO",
+    "lat": -34.6298193106713,
+    "lng": -58.5046864745636,
+    "note": "manually placed (Google Maps)"
+  },
+  {
+    "address": "Salvadora Maria del Carril 3097",
+    "barrio": "VILLA PUEYRREDON",
+    "lat": -34.5919344979629,
+    "lng": -58.5007107150453,
+    "note": "manually placed (Google Maps)"
+  }
+]

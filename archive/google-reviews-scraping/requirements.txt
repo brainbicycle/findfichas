@@ -1,0 +1,2 @@
+outscraper
+python-dotenv

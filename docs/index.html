@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¿Dónde comprar fichas LavaYa?</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top-bar">
+    <div id="search-bar">
+      <input id="search-input" type="text" placeholder="Buscar una dirección…" autocomplete="off" />
+      <div id="search-results"></div>
+    </div>
+
+    <div id="lang-switch" class="lang-switch">
+      <button type="button" class="lang-switch-btn" data-lang="es" title="Español">ES</button>
+      <button type="button" class="lang-switch-btn" data-lang="en" title="English">EN</button>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <div id="map-controls">
+    <button id="locate-btn" title="Mostrar mi ubicación" aria-label="Mostrar mi ubicación">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 3h-2.05A7.002 7.002 0 0 0 13 4.05V2h-2v2.05A7.002 7.002 0 0 0 4.05 11H2v2h2.05A7.002 7.002 0 0 0 11 19.95V22h2v-2.05A7.002 7.002 0 0 0 19.95 13H22v-2zm-9 7a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/></svg>
+    </button>
+
+    <div id="zoom-control">
+      <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+      <button id="zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="strings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

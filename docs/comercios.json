@@ -1,0 +1,1973 @@
+[
+  {
+    "address": "Gascon 897",
+    "barrio": "ALMAGRO",
+    "lat": -34.6005105,
+    "lng": -58.4236693,
+    "display_name": "897, Gascón, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, C1185AAN, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guardia Vieja 3843",
+    "barrio": "ALMAGRO",
+    "lat": -34.6008279,
+    "lng": -58.4184005,
+    "display_name": "3843, Guardia Vieja, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, 1175, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Bulnes 893",
+    "barrio": "ALMAGRO",
+    "lat": -34.6011156,
+    "lng": -58.4177513,
+    "display_name": "893, Bulnes, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, C1194AAD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Mario Bravo 697",
+    "barrio": "ALMAGRO",
+    "lat": -34.60159,
+    "lng": -58.4163005,
+    "display_name": "697, Mario Bravo, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, 1190, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Rivadavia 4123",
+    "barrio": "ALMAGRO",
+    "lat": -34.6126395,
+    "lng": -58.4239989,
+    "display_name": "4123, Avenida Rivadavia, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, C1205AAB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Diaz Velez 5320",
+    "barrio": "ALMAGRO",
+    "lat": -34.6085785,
+    "lng": -58.4222923,
+    "display_name": "Avenida Díaz Vélez, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, 1179, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Gascon 597",
+    "barrio": "ALMAGRO",
+    "lat": -34.6046599,
+    "lng": -58.4243039,
+    "display_name": "597, Gascón, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, C1181ACK, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Garcia Lorca 78",
+    "barrio": "CABALLITO",
+    "lat": -34.6209221,
+    "lng": -58.4448789,
+    "display_name": "78, Federico García Lorca, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1424CEL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Sarmiento 4187",
+    "barrio": "ALMAGRO",
+    "lat": -34.604463,
+    "lng": -58.4240696,
+    "display_name": "4187, Sarmiento, Calle de las Flores, Almagro, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, 1197, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Levalle 275",
+    "barrio": "AVELLANEDA",
+    "lat": -34.6577381,
+    "lng": -58.3694066,
+    "display_name": "275, General Levalle, Villa Tranquila, Crucecita, Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Laprida 91",
+    "barrio": "AVELLANEDA",
+    "lat": -34.6633625,
+    "lng": -58.3615285,
+    "display_name": "91, Laprida, Crucecita, Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Jujuy 283",
+    "barrio": "BALVANERA",
+    "lat": -34.6132253,
+    "lng": -58.4054981,
+    "display_name": "283, Avenida Jujuy, Once, Balvanera, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, 1083, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Valentin Vergara 1472",
+    "barrio": "BANFIELD",
+    "lat": -34.743544,
+    "lng": -58.3947722,
+    "display_name": "1472, Valentín Vergara, Banfield, Partido de Lomas de Zamora, Buenos Aires, 1828, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Montes de Oca 1654",
+    "barrio": "BARRACAS",
+    "lat": -34.646759,
+    "lng": -58.3728842,
+    "display_name": "1654, Avenida Manuel Augusto Montes de Oca, Barracas, Buenos Aires, Distrito del Diseño, Comuna 4, Ciudad Autónoma de Buenos Aires, C1269ABF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Montes de Oca 803",
+    "barrio": "BARRACAS",
+    "lat": -34.6379607,
+    "lng": -58.374849,
+    "display_name": "803, Avenida Manuel Augusto Montes de Oca, Barracas, Buenos Aires, Distrito del Diseño, Comuna 4, Ciudad Autónoma de Buenos Aires, C1269ABF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Montes de Oca 216",
+    "barrio": "BARRACAS",
+    "lat": -34.6311014,
+    "lng": -58.3764432,
+    "display_name": "216, Avenida Manuel Augusto Montes de Oca, Barracas, Buenos Aires, Distrito del Diseño, Comuna 4, Ciudad Autónoma de Buenos Aires, C1269ABF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Suarez 2002",
+    "barrio": "BARRACAS",
+    "lat": -34.6413724,
+    "lng": -58.3784566,
+    "display_name": "2002, Avenida Suárez, Barracas, Buenos Aires, Distrito del Diseño, Comuna 4, Ciudad Autónoma de Buenos Aires, 1274, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Neyer 8",
+    "barrio": "BECCAR",
+    "lat": -34.4629514,
+    "lng": -58.5253739,
+    "display_name": "8, Intendente Neyer, Quinta del Niño, Béccar, Partido de San Isidro, Buenos Aires, 1643, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Dr. Repetto 901",
+    "barrio": "MARTINEZ",
+    "lat": -34.4850897,
+    "lng": -58.5019302,
+    "display_name": "Domingo S. Repetto, Martínez, Partido de San Isidro, Buenos Aires, 1640, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Av. Sucre 2901",
+    "barrio": "BECCAR",
+    "lat": -34.4709593,
+    "lng": -58.5552228,
+    "display_name": "2901, Avenida Sucre, Béccar, Partido de San Isidro, Buenos Aires, B1644, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Amenabar 2470",
+    "barrio": "BELGRANO",
+    "lat": -34.5597529,
+    "lng": -58.461552,
+    "display_name": "2470, Amenábar, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1428AAT, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Monroe 3598",
+    "barrio": "BELGRANO",
+    "lat": -34.5654801,
+    "lng": -58.4711718,
+    "display_name": "3598, Avenida Monroe, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1430FED, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Monroe 2891",
+    "barrio": "BELGRANO",
+    "lat": -34.5608362,
+    "lng": -58.4643917,
+    "display_name": "2891, Monroe, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1428AAU, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Vuelta de Obligado 2294",
+    "barrio": "BELGRANO",
+    "lat": -34.5597332,
+    "lng": -58.4572626,
+    "display_name": "2294, Vuelta de Obligado, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426ABB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Cramer 1800",
+    "barrio": "BELGRANO",
+    "lat": -34.5677201,
+    "lng": -58.4589173,
+    "display_name": "1800, Avenida Crámer, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1428CPD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Virrey del Pino 2390",
+    "barrio": "BELGRANO",
+    "lat": -34.5660234,
+    "lng": -58.4519056,
+    "display_name": "2390, Virrey Del Pino, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426ABP, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Jose Hernandez 2426",
+    "barrio": "BELGRANO",
+    "lat": -34.5658728,
+    "lng": -58.4537461,
+    "display_name": "2426, José Hernández, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426ABR, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Libertador 6440",
+    "barrio": "BELGRANO",
+    "lat": -34.5527038,
+    "lng": -58.4513583,
+    "display_name": "6440, Avenida Del Libertador, Barrio River, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426ABC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Libertador y Pampa (Pto de Diarios)",
+    "barrio": "BELGRANO",
+    "lat": -34.5594217033706,
+    "lng": -58.4453125610729,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Monroe 1598",
+    "barrio": "BELGRANO",
+    "lat": -34.553649,
+    "lng": -58.4519404,
+    "display_name": "1598, Monroe, Barrio Chino, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426ABC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Montañeses 2782",
+    "barrio": "BELGRANO",
+    "lat": -34.5514582,
+    "lng": -58.4541275,
+    "display_name": "2782, Montañeses, Barrio Chino, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429BMC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Virrey Arredondo 2620",
+    "barrio": "BELGRANO",
+    "lat": -34.5661543,
+    "lng": -58.4501144,
+    "display_name": "Virrey Arredondo, Belgrano, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426BFB, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Jose Marmol 937",
+    "barrio": "BOEDO",
+    "lat": -34.6255134,
+    "lng": -58.4245923,
+    "display_name": "937, José Mármol, Boedo, Buenos Aires, Comuna 5, Ciudad Autónoma de Buenos Aires, C1236ABL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. La Plata 1421",
+    "barrio": "BOEDO",
+    "lat": -34.6317537,
+    "lng": -58.4258428,
+    "display_name": "1421, Avenida La Plata, Parque Chacabuco, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, 1250, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Campichuelo 301",
+    "barrio": "CABALLITO",
+    "lat": -34.6132575,
+    "lng": -58.4343749,
+    "display_name": "301, Campichuelo, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1405BOB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Gaona 2814",
+    "barrio": "CABALLITO",
+    "lat": -34.6134574,
+    "lng": -58.4583889,
+    "display_name": "Avenida Gaona, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1416DRJ, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Neuquen 1812",
+    "barrio": "CABALLITO",
+    "lat": -34.6158572,
+    "lng": -58.4578947,
+    "display_name": "Neuquén, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1406BOS, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Nicolas repetto 1113",
+    "barrio": "CABALLITO",
+    "lat": -34.6086161,
+    "lng": -58.4489765,
+    "display_name": "1113, Doctor Nicolás Repetto, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1416CLC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Paysandu 1507",
+    "barrio": "CABALLITO",
+    "lat": -34.606822,
+    "lng": -58.4566565,
+    "display_name": "1507, Paysandú, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1416CEK, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Pedro goyena 1591 (puesto de diarios)",
+    "barrio": "CABALLITO",
+    "lat": -34.6280155,
+    "lng": -58.4501009,
+    "display_name": "1591, Avenida Pedro Goyena, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1406GRR, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Directorio 105",
+    "barrio": "CABALLITO",
+    "lat": -34.6270998,
+    "lng": -58.4283456,
+    "display_name": "105, Avenida Directorio, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1424BDV, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Directorio 216",
+    "barrio": "CABALLITO",
+    "lat": -34.6275552,
+    "lng": -58.4299138,
+    "display_name": "216, Avenida Directorio, Parque Chacabuco, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1424BDV, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Del Barco Centenera 208",
+    "barrio": "CABALLITO",
+    "lat": -34.6220762,
+    "lng": -58.4408587,
+    "display_name": "208, Del Barco Centenera, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, 1475, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Emilio Mitre 408",
+    "barrio": "CABALLITO",
+    "lat": -34.6269792,
+    "lng": -58.4431521,
+    "display_name": "408, Emilio Mitre, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1406GZB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "J M Moreno 208",
+    "barrio": "CABALLITO",
+    "lat": -34.6203376069579,
+    "lng": -58.435268189906,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Formosa 487",
+    "barrio": "CABALLITO",
+    "lat": -34.6211631,
+    "lng": -58.434903,
+    "display_name": "487, Formosa, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1424AAQ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Bogota 984",
+    "barrio": "CABALLITO",
+    "lat": -34.6183314,
+    "lng": -58.4450936,
+    "display_name": "984, Bogotá, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1405CNV, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "San Martin 313",
+    "barrio": "CAMPANA",
+    "lat": -34.1624961,
+    "lng": -58.9603501,
+    "display_name": "313, San Martín, Campana, Partido de Campana, Buenos Aires, 2804, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "3 de Febrero 2608",
+    "barrio": "CASEROS",
+    "lat": -34.606,
+    "lng": -58.5638063,
+    "display_name": "2608, 647 - 3 de Febrero, Villa Alianza, Caseros, Partido de Tres de Febrero, Buenos Aires, B1678ABJ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "W. de Tata 4957",
+    "barrio": "CASEROS",
+    "lat": -34.6008286425743,
+    "lng": -58.5663106745648,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "San Pedro 913",
+    "barrio": "CASTELAR",
+    "lat": -34.6502585,
+    "lng": -58.6456497,
+    "display_name": "913, San Pedro, Castelar, Partido de Morón, Buenos Aires, B1712JOB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guevara 502",
+    "barrio": "CHACARITA",
+    "lat": -34.5863482,
+    "lng": -58.4519695,
+    "display_name": "502, Guevara, Chacarita, Buenos Aires, Distrito Audiovisual, Comuna 15, Ciudad Autónoma de Buenos Aires, C1427BRJ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Corrientes 6305",
+    "barrio": "CHACARITA",
+    "lat": -34.590392,
+    "lng": -58.4487855,
+    "display_name": "6305, Avenida Corrientes, Chacarita, Buenos Aires, Distrito Audiovisual, Comuna 15, Ciudad Autónoma de Buenos Aires, C1427BPB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Balbin 2406",
+    "barrio": "COGHLAN",
+    "lat": -34.5577844,
+    "lng": -58.4768307,
+    "display_name": "Avenida Doctor Ricardo Balbín, Coghlan, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1430FBM, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Freire 2302",
+    "barrio": "COGHLAN",
+    "lat": -34.5625175,
+    "lng": -58.4679328,
+    "display_name": "Capitán General Ramón Freire, Coghlan, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1430FED, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Freire 1448",
+    "barrio": "COGHLAN",
+    "lat": -34.5625175,
+    "lng": -58.4679328,
+    "display_name": "Capitán General Ramón Freire, Coghlan, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1430FED, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Dorrego 1825",
+    "barrio": "COLEGIALES",
+    "lat": -34.5808437,
+    "lng": -58.4423354,
+    "display_name": "1825, Dorrego, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, C1414BBF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "J. Newbery 3327",
+    "barrio": "COLEGIALES",
+    "lat": -34.5740789,
+    "lng": -58.4427089,
+    "display_name": "Jorge Newbery, Colegiales, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426AJF, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Santos Dumont 3487",
+    "barrio": "COLEGIALES",
+    "lat": -34.5813704,
+    "lng": -58.4467898,
+    "display_name": "Santos Dumont, Colegiales, Buenos Aires, Distrito Audiovisual, Comuna 13, Ciudad Autónoma de Buenos Aires, C1427BZB, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Lacroze 3577",
+    "barrio": "COLEGIALES",
+    "lat": -34.5765196,
+    "lng": -58.4486318,
+    "display_name": "Avenida Federico Lacroze, Colegiales, Buenos Aires, Distrito Audiovisual, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426DND, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Lacroze 3863",
+    "barrio": "COLEGIALES",
+    "lat": -34.5743244,
+    "lng": -58.4473596,
+    "display_name": "Avenida Federico Lacroze, Colegiales, Buenos Aires, Distrito Audiovisual, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426CQO, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Virrey Arredondo 3553",
+    "barrio": "COLEGIALES",
+    "lat": -34.5776849,
+    "lng": -58.4593117,
+    "display_name": "3553, Virrey Arredondo, Colegiales, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426EJP, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Elcano 3604",
+    "barrio": "COLEGIALES",
+    "lat": -34.5730781,
+    "lng": -58.4594277,
+    "display_name": "Avenida Elcano, Colegiales, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1426EJP, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Av. Rivadavia 1655",
+    "barrio": "CONGRESO",
+    "lat": -34.6088114356427,
+    "lng": -58.3899562610709,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Pasteur 177 (Pto de Diarios)",
+    "barrio": "CONGRESO",
+    "lat": -34.6074145934989,
+    "lng": -58.3992247764131,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Bdo de Irigoyen 598",
+    "barrio": "ESCOBAR",
+    "lat": -34.3509783,
+    "lng": -58.7983171,
+    "display_name": "598, Bernardo de Irigoyen, Belén de Escobar, Partido de Escobar, Buenos Aires, B1625ABD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Granaderos 582",
+    "barrio": "FLORES",
+    "lat": -34.6212207,
+    "lng": -58.4621963,
+    "display_name": "582, Granaderos, Flores, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1406FYG, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Yerbal 2765",
+    "barrio": "FLORES",
+    "lat": -34.6288836,
+    "lng": -58.4683866,
+    "display_name": "2765, Yerbal, Flores, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1406GMC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Avellaneda 2008",
+    "barrio": "FLORES",
+    "lat": -34.6226345,
+    "lng": -58.4597496,
+    "display_name": "2008, Avenida Avellaneda, Flores, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1406FYG, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Avellaneda 557",
+    "barrio": "FLORIDA",
+    "lat": -34.5336849,
+    "lng": -58.4805038,
+    "display_name": "557, Nicolás Avellaneda, Florida, Partido de Vicente López, Buenos Aires, B1602, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Maipu 578",
+    "barrio": "FLORIDA",
+    "lat": -34.5328551,
+    "lng": -58.4791107,
+    "display_name": "578, Avenida Maipú, Florida, Partido de Vicente López, Buenos Aires, B1602DYO, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "San Martin 2079",
+    "barrio": "FLORIDA",
+    "lat": -34.5275082,
+    "lng": -58.4908272,
+    "display_name": "2079, General José de San Martín, Florida, Partido de Vicente López, Buenos Aires, 1602, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Las Heras 1734",
+    "barrio": "FLORIDA",
+    "lat": -34.5327592,
+    "lng": -58.4817745,
+    "display_name": "1734, General Juan Gregorio de Las Heras, Florida, Partido de Vicente López, Buenos Aires, B1602DYO, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Rivadavia 15920",
+    "barrio": "HAEDO",
+    "lat": -34.6445748,
+    "lng": -58.5895457,
+    "display_name": "15920, Avenida Rivadavia, Güemes, Haedo, Partido de Morón, Buenos Aires, B1706ELH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Federico Lacroze 4978",
+    "barrio": "JOSE C. PAZ",
+    "lat": -34.5117056,
+    "lng": -58.7841297,
+    "display_name": "Federico Lacroze, Juan Vucetich, José C. Paz, Partido de José C. Paz, Buenos Aires, B1665, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Alvear 1051",
+    "barrio": "ITUZAINGO",
+    "lat": -34.6561048,
+    "lng": -58.671486,
+    "display_name": "1051, General Alvear, Villa Zona Norte, Ituzaingó, Partido de Ituzaingó, Buenos Aires, B1714LVH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Fragio 175",
+    "barrio": "ITUZAINGO",
+    "lat": -34.6587708,
+    "lng": -58.6693305,
+    "display_name": "175, Manuel Rodríguez Fragio, Villa Zona Norte, Ituzaingó, Partido de Ituzaingó, Buenos Aires, B1714LVH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Alte. Brown 201",
+    "barrio": "LA BOCA",
+    "lat": -34.6329974,
+    "lng": -58.3606414,
+    "display_name": "Aristóbulo Del Valle y Alte. Brown, Aristóbulo Del Valle, Isla Demarchi, La Boca, Buenos Aires, Distrito de Las Artes, Comuna 4, Ciudad Autónoma de Buenos Aires, 1160, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Olavarria 778",
+    "barrio": "LA BOCA",
+    "lat": -34.6382938,
+    "lng": -58.3633914,
+    "display_name": "778, Olavarría, La Boca, Buenos Aires, Distrito de Las Artes, Comuna 4, Ciudad Autónoma de Buenos Aires, C1160ABM, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Diaz Velez 692",
+    "barrio": "LA LUCILA",
+    "lat": -34.4970935,
+    "lng": -58.489589,
+    "display_name": "692, Manuel Díaz Vélez, La Lucila, Partido de Vicente López, Buenos Aires, B1637, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "9  de Julio 1514",
+    "barrio": "LANUS",
+    "lat": -34.7105149,
+    "lng": -58.3864503,
+    "display_name": "1514, Avenida 9 de Julio, Villa General Paz, Lanús Este, Partido de Lanús, Buenos Aires, B1824, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Margarita Weild 1314",
+    "barrio": "LANUS",
+    "lat": -34.71011,
+    "lng": -58.3889378,
+    "display_name": "1314, Margarita Weild, Villa General Paz, Lanús Este, Partido de Lanús, Buenos Aires, B1824, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Alsina 1993",
+    "barrio": "LOMAS DE ZAMORA",
+    "lat": -34.7598322,
+    "lng": -58.3962699,
+    "display_name": "1993, Avenida Alsina, Lomitas, Lomas de Zamora, Partido de Lomas de Zamora, Buenos Aires, 1832, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Laprida 462",
+    "barrio": "LOMAS DE ZAMORA",
+    "lat": -34.7603708,
+    "lng": -58.403479,
+    "display_name": "462, Francisco Narciso de Laprida, Lomitas, Lomas de Zamora, Partido de Lomas de Zamora, Buenos Aires, 1870, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Campo de Mayo 7665",
+    "barrio": "MARTIN CORONADO",
+    "lat": -34.5786912,
+    "lng": -58.5921146,
+    "display_name": "7665, 818 - Campo de Mayo, Villa Bosch, Partido de Tres de Febrero, Buenos Aires, B1683CRB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Antartida Argentina y San Lorenzo (puesto de diarios)",
+    "barrio": "MARTIN CORONADO",
+    "lat": -34.5796122998172,
+    "lng": -58.5926802398223,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Parana 3395",
+    "barrio": "MARTINEZ",
+    "lat": -34.5072463,
+    "lng": -58.5186905,
+    "display_name": "3395, Paraná, Olivos, Martínez, Partido de San Isidro, Buenos Aires, B1605BNA, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Santa Fe 1929 (puesto de diarios)",
+    "barrio": "MARTINEZ",
+    "lat": -34.4890575,
+    "lng": -58.5010525,
+    "display_name": "1929, Avenida Santa Fe, Martínez, Partido de San Isidro, Buenos Aires, 1640, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Carlos Calvo 1601",
+    "barrio": "MONSERRAT",
+    "lat": -34.6197884893298,
+    "lng": -58.3889636303863,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Entre Rios 701",
+    "barrio": "MONSERRAT",
+    "lat": -34.616948,
+    "lng": -58.3918232,
+    "display_name": "701, Avenida Entre Ríos, Balvanera, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, 1080, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Chile 1789",
+    "barrio": "MONSERRAT",
+    "lat": -34.6167816,
+    "lng": -58.3914128,
+    "display_name": "1789, Chile, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1078AAP, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Belgrano 1902",
+    "barrio": "MONSERRAT",
+    "lat": -34.6121919,
+    "lng": -58.3675959,
+    "display_name": "Avenida Belgrano, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1063ACR, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Santiago del Estero 840",
+    "barrio": "MONSERRAT",
+    "lat": -34.6181343,
+    "lng": -58.3842272,
+    "display_name": "840, Santiago del Estero, Constitución, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1100AAM, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Mexico 699",
+    "barrio": "MONSERRAT",
+    "lat": -34.6149366,
+    "lng": -58.3759655,
+    "display_name": "699, México, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, 1095, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Moreno 530",
+    "barrio": "MORON",
+    "lat": -34.6584145,
+    "lng": -58.6168469,
+    "display_name": "530, Mariano Moreno, Viejo Urbano, Morón, Partido de Morón, Buenos Aires, B1708, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "9 de Julio 596",
+    "barrio": "MORON",
+    "lat": -34.6546448,
+    "lng": -58.6185003,
+    "display_name": "596, 9 de Julio, Viejo Urbano, Morón, Partido de Morón, Buenos Aires, 1708, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Belgrano 497",
+    "barrio": "MORON",
+    "lat": -34.6537406,
+    "lng": -58.6213491,
+    "display_name": "497, General Belgrano, Viejo Urbano, Morón, Partido de Morón, Buenos Aires, 1708, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Mendoza 395",
+    "barrio": "MORON",
+    "lat": -34.6446433,
+    "lng": -58.6224716,
+    "display_name": "395, Mendoza, Morón, Partido de Morón, Buenos Aires, 1708, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Irish Town",
+    "barrio": "NORDELTA",
+    "lat": -34.3948327591045,
+    "lng": -58.6499434745728,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Deli Moon",
+    "barrio": "NORDELTA",
+    "lat": -34.3952950380718,
+    "lng": -58.6537315923306,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Deli Moon Santa Barbara",
+    "barrio": "NORDELTA",
+    "lat": -34.4467384220027,
+    "lng": -58.6324713168998,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Nuñez 2507",
+    "barrio": "NUÑEZ",
+    "lat": -34.550685,
+    "lng": -58.4686398,
+    "display_name": "2507, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429AAU, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Moldes 3492",
+    "barrio": "NUÑEZ",
+    "lat": -34.5518554,
+    "lng": -58.4701014,
+    "display_name": "3492, Moldes, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429AAU, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Larralde 1628",
+    "barrio": "NUÑEZ",
+    "lat": -34.5453133,
+    "lng": -58.4607305,
+    "display_name": "1628, Crisólogo Larralde, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1428BIN, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guayra 1622",
+    "barrio": "NUÑEZ",
+    "lat": -34.5487134,
+    "lng": -58.4569289,
+    "display_name": "1622, Guayra, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429BMC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Montañeses 3097",
+    "barrio": "NUÑEZ",
+    "lat": -34.5485849,
+    "lng": -58.4565838,
+    "display_name": "3097, Montañeses, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429BMC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Ramallo 2375",
+    "barrio": "NUÑEZ",
+    "lat": -34.5427581,
+    "lng": -58.4723082,
+    "display_name": "2375, Ramallo, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429ABC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Roma 404",
+    "barrio": "OLIVOS",
+    "lat": -34.5015794,
+    "lng": -58.4825172,
+    "display_name": "404, Roma, Olivos, Partido de Vicente López, Buenos Aires, 1637, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Maipu 3140 (P. de diarios)",
+    "barrio": "OLIVOS",
+    "lat": -34.5070174,
+    "lng": -58.4930481,
+    "display_name": "3140, Avenida Maipú, Olivos, Partido de Vicente López, Buenos Aires, B1636AAV, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Maipu 3796",
+    "barrio": "OLIVOS",
+    "lat": -34.5012811,
+    "lng": -58.4960662,
+    "display_name": "3796, Avenida Maipú, Olivos, Partido de Vicente López, Buenos Aires, B1636EMA, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Maipu 3498",
+    "barrio": "OLIVOS",
+    "lat": -34.5038729,
+    "lng": -58.4947557,
+    "display_name": "3498, Avenida Maipú, Olivos, Partido de Vicente López, Buenos Aires, B1636EMA, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Corrientes 623",
+    "barrio": "OLIVOS",
+    "lat": -34.5089581,
+    "lng": -58.4808853,
+    "display_name": "623, Corrientes, Olivos, Partido de Vicente López, Buenos Aires, 1637, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Libertador 2494",
+    "barrio": "OLIVOS",
+    "lat": -34.5073877,
+    "lng": -58.4799787,
+    "display_name": "2494, Avenida del Libertador, Olivos, Partido de Vicente López, Buenos Aires, 1637, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guemes 3202",
+    "barrio": "PALERMO",
+    "lat": -34.5833794,
+    "lng": -58.4211537,
+    "display_name": "Güemes, Alto Palermo, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Bonpland 1256",
+    "barrio": "PALERMO",
+    "lat": -34.584367,
+    "lng": -58.4384998,
+    "display_name": "Bonpland, Palermo Hollywood, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, C1414CHW, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Bonpland 2291",
+    "barrio": "PALERMO",
+    "lat": -34.5788198,
+    "lng": -58.4320042,
+    "display_name": "Los Amachones, 2291, Bonpland, Palermo Hollywood, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425FWC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guatemala 5620",
+    "barrio": "PALERMO",
+    "lat": -34.5801859,
+    "lng": -58.4322651,
+    "display_name": "5620, Guatemala, Palermo Hollywood, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425FWC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Maure 2574",
+    "barrio": "PALERMO",
+    "lat": -34.5701333,
+    "lng": -58.4401516,
+    "display_name": "Maure, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1426BJC, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Nicaragua 5816",
+    "barrio": "PALERMO",
+    "lat": -34.5799325,
+    "lng": -58.4358223,
+    "display_name": "5816, Nicaragua, Palermo Hollywood, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425BIO, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Cabildo 245",
+    "barrio": "PALERMO",
+    "lat": -34.5729136,
+    "lng": -58.4389123,
+    "display_name": "245, Avenida Cabildo, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1426AAC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Cerviño 3715",
+    "barrio": "PALERMO",
+    "lat": -34.5792953,
+    "lng": -58.411475,
+    "display_name": "3715, Cerviño, Palermo Botánico, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425EYL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Soler 4410",
+    "barrio": "PALERMO",
+    "lat": -34.5889874,
+    "lng": -58.4224484,
+    "display_name": "4410, Soler, Palermo Soho, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1414DOS, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Sanchez de Bustamante 1189",
+    "barrio": "PALERMO",
+    "lat": -34.5834862,
+    "lng": -58.4019915,
+    "display_name": "Sánchez de Bustamante, Avenida General Las Heras, La Isla, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1425AAS, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Sarmiento 3583",
+    "barrio": "PALERMO",
+    "lat": -34.5710137,
+    "lng": -58.4114384,
+    "display_name": "Avenida Presidente Sarmiento, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425ABX, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Bulnes 1807",
+    "barrio": "PALERMO",
+    "lat": -34.588251,
+    "lng": -58.4112129,
+    "display_name": "Bulnes, Avenida Santa Fe, Alto Palermo, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425DKI, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Juncal 3047",
+    "barrio": "PALERMO",
+    "lat": -34.5848986,
+    "lng": -58.4113576,
+    "display_name": "Juncal, Alto Palermo, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425DGS, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Juncal 3404",
+    "barrio": "PALERMO",
+    "lat": -34.5846301,
+    "lng": -58.411903,
+    "display_name": "3404, Juncal, Alto Palermo, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425DGQ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Las Heras 3806",
+    "barrio": "PALERMO",
+    "lat": -34.5819739,
+    "lng": -58.4130638,
+    "display_name": "3806, Avenida General Las Heras, Palermo Botánico, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425ATD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Godoy Cruz 2825",
+    "barrio": "PALERMO",
+    "lat": -34.577472,
+    "lng": -58.4240176,
+    "display_name": "2825, Godoy Cruz, Palermo Pacífico, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425BHH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Luis Maria Campos 242",
+    "barrio": "PALERMO",
+    "lat": -34.5740287,
+    "lng": -58.4322921,
+    "display_name": "Brusati, 242, Avenida Luis María Campos, Las Cañitas, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, 1426, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Maure 1728",
+    "barrio": "PALERMO",
+    "lat": -34.5670045,
+    "lng": -58.4360958,
+    "display_name": "1728, Maure, Las Cañitas, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1426AAH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Salguero 2881",
+    "barrio": "PALERMO",
+    "lat": -34.5791386,
+    "lng": -58.407189,
+    "display_name": "2881, Jerónimo Salguero, Palermo Norte, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425DEL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Salguero 2972",
+    "barrio": "PALERMO",
+    "lat": -34.5780216,
+    "lng": -58.4063365,
+    "display_name": "2972, Jerónimo Salguero, Palermo Norte, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425DDA, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Arevalo 1565",
+    "barrio": "PALERMO",
+    "lat": -34.5821419,
+    "lng": -58.4416574,
+    "display_name": "1565, Arévalo, Palermo, Buenos Aires, Distrito Audiovisual, Comuna 14, Ciudad Autónoma de Buenos Aires, 1414, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Belaustegui 1405",
+    "barrio": "PATERNAL",
+    "lat": -34.6067698275756,
+    "lng": -58.4598639185441,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Oliden y Mitre",
+    "barrio": "PILAR",
+    "lat": -34.4396672590268,
+    "lng": -58.799313278869,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Tucuman 802",
+    "barrio": "PILAR",
+    "lat": -34.4558199,
+    "lng": -58.916411,
+    "display_name": "802, Tucumán, Villa Morra, Pilar, Partido del Pilar, Buenos Aires, 1629, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "H. Yrigoyen 483",
+    "barrio": "PILAR",
+    "lat": -34.4574479,
+    "lng": -58.9075465,
+    "display_name": "Hipólito Yrigoyen, Villa Morra, Pilar, Partido del Pilar, Buenos Aires, 1629, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Juan B. Justo 373",
+    "barrio": "PILAR",
+    "lat": -34.4524638179063,
+    "lng": -58.9026369745707,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Las Camelias 3453 - local 1",
+    "barrio": "PILAR",
+    "lat": -34.436586,
+    "lng": -58.7922253,
+    "display_name": "Las Camelias, Del Viso, Partido del Pilar, Buenos Aires, B1664, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Avelino Diaz 1304",
+    "barrio": "PQUE. CHACABUCO",
+    "lat": -34.6371723,
+    "lng": -58.4383799,
+    "display_name": "1304, Avelino Díaz, Parque Chacabuco, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, 1047, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Olga Cosettini 1150",
+    "barrio": "PUERTO MADERO",
+    "lat": -34.6102507086719,
+    "lng": -58.3633492168933,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Saavedra 530",
+    "barrio": "RAMOS MEJIA",
+    "lat": -34.6486339,
+    "lng": -58.5676241,
+    "display_name": "530, Saavedra, Ramos Mejía Sur, Ramos Mejía, Partido de La Matanza, Buenos Aires, B1704FLD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Moreno 13",
+    "barrio": "RAMOS MEJIA",
+    "lat": -34.6407174,
+    "lng": -58.5631305,
+    "display_name": "13, Mariano Moreno, Ramos Mejía Norte, Ramos Mejía, Partido de La Matanza, Buenos Aires, B1704BKF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guido 1756",
+    "barrio": "RECOLETA",
+    "lat": -34.5904726,
+    "lng": -58.3895436,
+    "display_name": "Like, 1756, Guido, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, 1024, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Aguero 1284",
+    "barrio": "RECOLETA",
+    "lat": -34.5917097,
+    "lng": -58.4070715,
+    "display_name": "Agüero, Avenida Santa Fe, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1425BGQ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Cordoba 2087",
+    "barrio": "RECOLETA",
+    "lat": -34.599607,
+    "lng": -58.3969517,
+    "display_name": "2087, Avenida Córdoba, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1120AAC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Juncal 2607",
+    "barrio": "RECOLETA",
+    "lat": -34.5901721,
+    "lng": -58.4033382,
+    "display_name": "2607, Juncal, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1425BGC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Posadas 1173",
+    "barrio": "RECOLETA",
+    "lat": -34.5852625,
+    "lng": -58.3902856,
+    "display_name": "Avenida Alvear, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1113AAX, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Rodriguez Peña 1075",
+    "barrio": "RECOLETA",
+    "lat": -34.5973467,
+    "lng": -58.3929792,
+    "display_name": "Rodriguez Peña, Marcelo T. de Alvear, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, 1023, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "M. T. de Alvear 815",
+    "barrio": "RECOLETA",
+    "lat": -34.5965923,
+    "lng": -58.4002867,
+    "display_name": "Azcuénaga y M.T. de Alvear, Azcuénaga, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1115AAF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Las Heras 2031",
+    "barrio": "RECOLETA",
+    "lat": -34.5897661,
+    "lng": -58.3941257,
+    "display_name": "2031, Avenida General Las Heras, La Isla, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, 1128, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Tagle 2504",
+    "barrio": "RECOLETA",
+    "lat": -34.5842789,
+    "lng": -58.4005121,
+    "display_name": "2504, Tagle, La Isla, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425AAR, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Arias 2899",
+    "barrio": "SAAVEDRA",
+    "lat": -34.5437856,
+    "lng": -58.4780412,
+    "display_name": "2899, Arias, Saavedra, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1429AAL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "San Juan 2858",
+    "barrio": "SAN CRISTOBAL",
+    "lat": -34.6242371,
+    "lng": -58.4049587,
+    "display_name": "2858, Avenida San Juan, San Cristóbal, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, 1246, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Caseros 2812",
+    "barrio": "PARQUE PATRICIOS",
+    "lat": -34.6366867,
+    "lng": -58.4023769,
+    "display_name": "2812, Avenida Caseros, Parque Patricios, Buenos Aires, Distrito Tecnológico, Comuna 4, Ciudad Autónoma de Buenos Aires, 1264, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "La Rioja 1004",
+    "barrio": "SAN CRISTOBAL",
+    "lat": -34.6221019,
+    "lng": -58.4072825,
+    "display_name": "1004, La Rioja, San Cristóbal, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, 1231, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Independencia 2447",
+    "barrio": "SAN CRISTOBAL",
+    "lat": -34.6184883,
+    "lng": -58.4005294,
+    "display_name": "2447, Avenida Independencia, Balvanera, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, C1225AAG, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Independencia 2676",
+    "barrio": "SAN CRISTOBAL",
+    "lat": -34.6190452,
+    "lng": -58.4032406,
+    "display_name": "Farmacity, 2676, Avenida Independencia, San Cristóbal, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, C1225AAI, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Independencia 3829",
+    "barrio": "SAN CRISTOBAL",
+    "lat": -34.6185733,
+    "lng": -58.3998913,
+    "display_name": "Avenida Independencia, Balvanera, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, C1225AAF, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Juan de Garay 3102",
+    "barrio": "PARQUE PATRICIOS",
+    "lat": -34.6296794,
+    "lng": -58.4084925,
+    "display_name": "3102, Avenida Juan de Garay, Parque Patricios, Buenos Aires, Comuna 4, Ciudad Autónoma de Buenos Aires, 1256, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Acoyte 675",
+    "barrio": "CABALLITO",
+    "lat": -34.6110534,
+    "lng": -58.4390448,
+    "display_name": "675, Avenida Acoyte, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, 1405, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Boedo 335",
+    "barrio": "BOEDO",
+    "lat": -34.6381923,
+    "lng": -58.416023,
+    "display_name": "Avenida Boedo, Boedo, Buenos Aires, Distrito Tecnológico, Comuna 5, Ciudad Autónoma de Buenos Aires, C1263AAE, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Pte. Peron 501",
+    "barrio": "SAN FERNANDO",
+    "lat": -34.4369407,
+    "lng": -58.5604822,
+    "display_name": "501, Avenida Presidente Teniente General Juan Domingo Perón, San Fernando, Partido de San Fernando, Buenos Aires, B1646CZF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Simon de Iriondo 1117",
+    "barrio": "SAN FERNANDO",
+    "lat": -34.4528155,
+    "lng": -58.53953,
+    "display_name": "1117, Simón de Iriondo, Punta Chica, Victoria, Partido de San Fernando, Buenos Aires, 1644, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "25 De Mayo 190",
+    "barrio": "SAN ISIDRO",
+    "lat": -34.4700347,
+    "lng": -58.5087266,
+    "display_name": "190, Avenida 25 de Mayo, Carreras, San Isidro, Partido de San Isidro, Buenos Aires, 1642, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "San Martin 1906",
+    "barrio": "SAN MARTIN",
+    "lat": -34.5807188,
+    "lng": -58.5391137,
+    "display_name": "1906, 97 - Santiago de Liniers, Ciudad del Libertador General San Martín, Partido de General San Martín, Buenos Aires, B1650, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Delia 914",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.54590958858474,
+    "lng": -58.703205795423585,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Sarmiento 1023",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.5466208,
+    "lng": -58.7079278,
+    "display_name": "Domingo Faustino Sarmiento, San Miguel, Partido de San Miguel, Buenos Aires, B1663, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Serrano 1324",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.5298392,
+    "lng": -58.7218803,
+    "display_name": "Serrano, Belgrano, San Miguel, Partido de San Miguel, Buenos Aires, B1663, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Av. Peron 604",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.5380585,
+    "lng": -58.7176527,
+    "display_name": "Avenida Presidente Juan Domingo Perón, San Miguel, Partido de San Miguel, Buenos Aires, B1663, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Rosetti y Saavedra",
+    "barrio": "SAN MIGUEL",
+    "lat": -34.542411,
+    "lng": -58.6943706,
+    "display_name": "Rosetti y Saavedra, Rosetti, Muñiz, Partido de San Miguel, Buenos Aires, 1663, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Callao 695",
+    "barrio": "SAN NICOLAS",
+    "lat": -34.6009432,
+    "lng": -58.3926137,
+    "display_name": "695, Avenida Callao, San Nicolás, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1022AAG, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Independencia 412",
+    "barrio": "SAN TELMO",
+    "lat": -34.617317,
+    "lng": -58.3719054,
+    "display_name": "412, Avenida Independencia, San Telmo, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1200AAR, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Peru 1382",
+    "barrio": "SAN TELMO",
+    "lat": -34.6241202,
+    "lng": -58.3739557,
+    "display_name": "1382, Perú, San Telmo, Buenos Aires, Distrito de Las Artes, Comuna 1, Ciudad Autónoma de Buenos Aires, 1141, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Defensa 1745",
+    "barrio": "SAN TELMO",
+    "lat": -34.6285982,
+    "lng": -58.3708817,
+    "display_name": "1745, Defensa, Barracas, Buenos Aires, Distrito de Las Artes, Comuna 4, Ciudad Autónoma de Buenos Aires, C1143AAH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Defensa 1649",
+    "barrio": "SAN TELMO",
+    "lat": -34.6274056,
+    "lng": -58.3709895,
+    "display_name": "1649, Defensa, Barracas, Buenos Aires, Distrito de Las Artes, Comuna 4, Ciudad Autónoma de Buenos Aires, C1143AAH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Rodriguez Peña 2209",
+    "barrio": "SANTOS LUGARES",
+    "lat": -34.6024359,
+    "lng": -58.5498698,
+    "display_name": "2209, 425 - Rodríguez Peña, Santos Lugares, Partido de Tres de Febrero, Buenos Aires, B1676BUQ, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Meeks 1189",
+    "barrio": "TEMPERLEY",
+    "lat": -34.7755579,
+    "lng": -58.3974213,
+    "display_name": "Avenida Meeks, Barrio Inglés, Temperley, Partido de Lomas de Zamora, Buenos Aires, 1834, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Cazon 295",
+    "barrio": "TIGRE",
+    "lat": -34.4324538,
+    "lng": -58.5687023,
+    "display_name": "295, Avenida Daniel M. Cazón, Tigre, Partido de Tigre, Buenos Aires, B1648EWC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Guareschi 158",
+    "barrio": "TIGRE",
+    "lat": -34.4239705,
+    "lng": -58.5741842,
+    "display_name": "158, Pedro Guareschi, Tigre, Partido de Tigre, Buenos Aires, B1648AUH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Maipu 262",
+    "barrio": "TIGRE",
+    "lat": -34.4150731,
+    "lng": -58.5899268,
+    "display_name": "Maipú, Tigre, Partido de Tigre, Buenos Aires, B1648DAP, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Italia 1300",
+    "barrio": "TIGRE",
+    "lat": -34.4448697,
+    "lng": -58.5772871,
+    "display_name": "Italia, Villa Adalguiza, San Fernando, Partido de San Fernando, Buenos Aires, B1648CIG, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Albarellos 1298",
+    "barrio": "TIGRE",
+    "lat": -34.440249,
+    "lng": -58.5846704,
+    "display_name": "Albarellos, Tigre, Partido de Tigre, Buenos Aires, B1608BBL, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Av. Roca 715",
+    "barrio": "VICENTE LOPEZ",
+    "lat": -34.5106992,
+    "lng": -58.5136949,
+    "display_name": "Avenida Francisco Uzal, Loma de Roca, Olivos, Partido de Vicente López, Buenos Aires, B1605DSR, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Libertador 1113",
+    "barrio": "VICENTE LOPEZ",
+    "lat": -34.5235626,
+    "lng": -58.4726982,
+    "display_name": "1113, Avenida del Libertador, Vicente López, Partido de Vicente López, Buenos Aires, 1638, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Libertador 1817",
+    "barrio": "VICENTE LOPEZ",
+    "lat": -34.5162426,
+    "lng": -58.4759079,
+    "display_name": "1817, Avenida del Libertador, Vicente López, Partido de Vicente López, Buenos Aires, 1638, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Lacroze 4850",
+    "barrio": "VILLA BALLESTER",
+    "lat": -34.5486615,
+    "lng": -58.5536199,
+    "display_name": "4850, 61 - Lacroze, Villa Ballester Noreste, Partido de General San Martín, Buenos Aires, B1653BFF, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Apolinario Figueroa 516",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6056496,
+    "lng": -58.4473906,
+    "display_name": "516, Coronel Apolinario Figueroa, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1416CPE, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "San Martin 1941",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6051523,
+    "lng": -58.4554262,
+    "display_name": "1941, Avenida San Martín, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1416CRR, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Honorio Pueyrredon 1308",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6053432,
+    "lng": -58.4474215,
+    "display_name": "1308, Avenida Doctor Honorio Pueyrredón, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1414CED, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Estado de Israel 4623",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.5999655,
+    "lng": -58.4305145,
+    "display_name": "4623, Avenida Estado de Israel, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1192, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Estado de Israel 4741",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6011184,
+    "lng": -58.4315504,
+    "display_name": "4741, Avenida Estado de Israel, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, 1122, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Julian Alvarez 374",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6009075,
+    "lng": -58.4366911,
+    "display_name": "374, Julián Baltasar Álvarez, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1414AJD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Acevedo 507",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.597206,
+    "lng": -58.4391289,
+    "display_name": "507, Acevedo, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1414ASL, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Scalabrini Ortiz 779",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.5966928,
+    "lng": -58.433571,
+    "display_name": "779, Avenida Raúl Scalabrini Ortiz, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1414DNH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Juan B. Justo 2409",
+    "barrio": "VILLA CRESPO",
+    "lat": -34.6024116,
+    "lng": -58.4555743,
+    "display_name": "Avenida Juan Bautista Justo, Villa Crespo, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1416DJD, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Pedro Lozano 3683",
+    "barrio": "VILLA DEL PARQUE",
+    "lat": -34.6042735,
+    "lng": -58.5003176,
+    "display_name": "3683, Pedro Lozano, Villa del Parque, Buenos Aires, Comuna 11, Ciudad Autónoma de Buenos Aires, C1417AOP, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Alvarez Jonte 3677",
+    "barrio": "VILLA DEL PARQUE",
+    "lat": -34.6132014,
+    "lng": -58.49285,
+    "display_name": "3677, Álvarez Jonte, Villa del Parque, Buenos Aires, Comuna 11, Ciudad Autónoma de Buenos Aires, C1407GON, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Lope de Vega 2818",
+    "barrio": "VILLA DEL PARQUE",
+    "lat": -34.6161119702011,
+    "lng": -58.5222113015511,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Nazarre 3387",
+    "barrio": "VILLA DEL PARQUE",
+    "lat": -34.6033603,
+    "lng": -58.4966999,
+    "display_name": "3387, Nazarre, Villa del Parque, Buenos Aires, Comuna 11, Ciudad Autónoma de Buenos Aires, C1417AOP, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Beiro 3685",
+    "barrio": "VILLA DEVOTO",
+    "lat": -34.6012961,
+    "lng": -58.5046749,
+    "display_name": "3685, Avenida Francisco Beiró, Villa Devoto, Buenos Aires, Comuna 11, Ciudad Autónoma de Buenos Aires, C1419HYW, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "A. M. Cervantes 5137",
+    "barrio": "VILLA LURO",
+    "lat": -34.6298193106713,
+    "lng": -58.5046864745636,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Segurola 329",
+    "barrio": "VELEZ SARSFIELD",
+    "lat": -34.6308557,
+    "lng": -58.4861137,
+    "display_name": "329, Segurola, Floresta, Buenos Aires, Comuna 10, Ciudad Autónoma de Buenos Aires, C1407DYH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Mosconi 3106",
+    "barrio": "VILLA PUEYRREDON",
+    "lat": -34.5880216,
+    "lng": -58.5048823,
+    "display_name": "3106, Avenida General Mosconi, Villa Pueyrredón, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1419, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Salvadora Maria del Carril 3097",
+    "barrio": "VILLA PUEYRREDON",
+    "lat": -34.5919344979629,
+    "lng": -58.5007107150453,
+    "display_name": "manually placed (Google Maps)",
+    "needs_review": false,
+    "precision": "manual"
+  },
+  {
+    "address": "Artigas 4118",
+    "barrio": "VILLA PUEYRREDON",
+    "lat": -34.5877417,
+    "lng": -58.49391,
+    "display_name": "4118, General José Gervasio Artigas, Villa Pueyrredón, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431EGH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Altolaguirre 2209",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5783763,
+    "lng": -58.4895441,
+    "display_name": "2209, Altolaguirre, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431EGH, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Triunvirato 4896",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.573137,
+    "lng": -58.4880774,
+    "display_name": "4896, Avenida Triunvirato, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431DOD, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Congreso 5002",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.56941,
+    "lng": -58.489206,
+    "display_name": "5002, Avenida Congreso, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431DUB, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Monroe 4185",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5686307,
+    "lng": -58.4771067,
+    "display_name": "4185, Monroe, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, 1430, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Monroe 4526",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5708397,
+    "lng": -58.480219,
+    "display_name": "4526, Monroe, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, 1431, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Triunvirato 3613",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5714076,
+    "lng": -58.4901311,
+    "display_name": "Triunvirato, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431DOD, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Triunvirato 3829",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5714076,
+    "lng": -58.4901311,
+    "display_name": "Triunvirato, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431DOD, Argentina",
+    "needs_review": false,
+    "precision": "street"
+  },
+  {
+    "address": "Olazabal 4878",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.575431,
+    "lng": -58.4837809,
+    "display_name": "4878, Avenida Olazábal, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, 1431, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Valdenegro 3002",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.567313,
+    "lng": -58.485851,
+    "display_name": "3002, Valdenegro, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1431AJI, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Echeverria 4264",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5736431,
+    "lng": -58.4737962,
+    "display_name": "Kioskiri, 4264, Echeverría, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, 1430, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Echeverria 4102",
+    "barrio": "VILLA URQUIZA",
+    "lat": -34.5727861,
+    "lng": -58.4723931,
+    "display_name": "4102, Echeverría, Villa Urquiza, Buenos Aires, Comuna 12, Ciudad Autónoma de Buenos Aires, C1426ABC, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  },
+  {
+    "address": "Av. Anta 55",
+    "barrio": "ZARATE",
+    "lat": -34.1001181,
+    "lng": -59.0345599,
+    "display_name": "55, Avenida Anta, Zárate, Partido de Zárate, Buenos Aires, 2800, Argentina",
+    "needs_review": false,
+    "precision": "house"
+  }
+]
