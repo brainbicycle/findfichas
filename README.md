@@ -22,7 +22,8 @@ filled in manually via `geocode_overrides.json` - see comments in the script
 for the format.
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+python3 -m venv .venv && source .venv/bin/activate      # bash/zsh
+python3 -m venv .venv && source .venv/bin/activate.fish # fish
 pip install -r requirements.txt
 python geocode_comercios.py
 ```
