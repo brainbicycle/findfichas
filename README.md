@@ -34,12 +34,3 @@ cd docs && python3 -m http.server 8765
 ```
 
 Then open http://localhost:8765.
-
-## Archive
-
-`archive/google-reviews-scraping/` — an earlier approach that mined Google
-Maps reviews for kiosco mentions of "lavaya"/"ficha", abandoned once the
-official list above made it unnecessary. See the NOTE.md in there for why
-it was also expensive enough ($60 for a 3-barrio pilot, ~$400 projected
-full run) that killing it was the right call independent of the official
-list — it's a hobby project, not something worth spending real money on.
